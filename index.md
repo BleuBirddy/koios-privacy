@@ -6,7 +6,7 @@ title: Koios Privacy Policy
 
 _Last updated: December 6, 2026_
 
-Koios is a reader for books, comics, PDFs and audiobooks on iPhone and iPad. It is made by BleuBirddy.
+Koios is a reader for books, comics and PDFs on iPhone and iPad. It is made by BleuBirddy.
 
 ## What Koios collects
 
@@ -25,7 +25,7 @@ Koios keeps the files you import and what you do with them: titles, covers, fold
 
 Koios sends none of your data over the internet on its own. These are the cases where something can leave your device or the app:
 
-- **Books that link to the web.** Some ebooks (EPUB files, and Kindle books in MOBI or AZW3 format) contain pictures, styles or scripts that load from a website. When you open such a book, your device contacts that website, which can see your IP address and the usual details of a web request. A script in a book can also send the website information about what happens on the page, such as that you opened it. The website's own privacy policy applies. Web pages you import (.html files) are cleaned at import so that they load nothing from the web.
+- **Books that link to the web.** Some ebooks (EPUB files, and Kindle books in MOBI or AZW3 format) contain pictures, styles or scripts meant to load from a website. Koios blocks these: opening a book loads nothing from the internet, so no website learns that you opened it. A script inside a book can still run on its own page, but it cannot send anything anywhere. Web pages you import (.html files) are also cleaned at import.
 - **Links you tap** in a book or PDF open in your browser.
 - **Sharing and exporting.** Files, exports and notes go only where you send them. An export "with reading data" includes your reading status, places, series, highlights, notes and bookmarks.
 - **iOS features you choose**, such as Look Up, Translate or Share on selected text, are handled by Apple and the apps you pick, under their own privacy policies.
